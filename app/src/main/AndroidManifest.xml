@@ -1,5 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <queries>
+        <package android:name="com.ubercab" />
+        <package android:name="com.ubercab.eats" />
+        <package android:name="com.ubercab.driver" />
+        <package android:name="com.ubercab.driver.partner" />
+        <package android:name="com.ubercab.fleet" />
+        <package android:name="com.uber.restaurantmanager" />
+    </queries>
     <application android:allowBackup="false" android:label="WardhereCloner" android:theme="@android:style/Theme.Material.NoActionBar" android:supportsRtl="true">
         <activity android:name=".MainActivity" android:exported="true">
             <intent-filter>
